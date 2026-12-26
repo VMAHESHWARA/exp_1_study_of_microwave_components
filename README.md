@@ -217,4 +217,5 @@ A short section of waveguide with a probe transition to coax mounted on the broa
 
 
 ## Conclusion
-Microwave components have successfully been studied.
+<img width="1547" height="492" alt="image" src="https://github.com/user-attachments/assets/15617d48-0d5a-4839-866d-64608231ec20" />
+
